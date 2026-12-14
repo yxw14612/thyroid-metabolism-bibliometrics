@@ -1,0 +1,26 @@
+# Restricted database exports — never commit these.
+# They are covered by the Scopus / Web of Science subscription licences and are
+# kept outside the public package (see QUICKSTART.md, section 3).
+01_data/scopus_484.csv
+01_data/wos_455.csv
+01_data/wos_455_plain.txt
+01_data/corpus_578_unified.csv
+01_data/scopus v2.csv
+01_data/scopus.csv
+01_data/download500.txt
+01_data/download501-702.txt
+01_data/download_v2_1-500.txt
+01_data/download_v2_501-1000.txt
+01_data/download_v2_1001-1006.txt
+
+# Generated output (the folder ships empty; keep only the placeholder)
+03_figures/*
+!03_figures/.gitkeep
+
+# OS / editor / Python cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
