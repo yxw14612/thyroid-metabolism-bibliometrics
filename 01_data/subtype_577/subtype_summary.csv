@@ -1,0 +1,8 @@
+subtype,count,group
+PTC,209,DTC
+FTC,29,DTC
+oncocytic,21,other-unspecified
+MTC,13,MTC
+ATC,73,ATC-PDTC
+PDTC,7,ATC-PDTC
+other/unspecified,225,other-unspecified

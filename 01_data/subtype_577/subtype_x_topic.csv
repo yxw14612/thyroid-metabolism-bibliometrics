@@ -1,0 +1,5 @@
+group,topic_0,topic_1,topic_2,topic_3,topic_4,topic_5,topic_6,topic_7,topic_8,topic_9,topic_10,total
+DTC,44,41,6,32,18,12,14,21,8,7,5,208
+MTC,5,1,1,0,0,4,1,0,0,0,0,12
+ATC-PDTC,2,12,14,6,8,6,5,2,6,0,8,69
+other-unspecified,42,29,54,24,28,13,9,5,5,10,3,222
